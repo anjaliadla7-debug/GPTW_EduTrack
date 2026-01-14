@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Poll System - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="sidebar">
+        <h3>Admin Panel</h3>
+        <a href="admin.html">Dashboard</a>
+        <a href="poll_admin.html">Poll System</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <div class="main">
+        <h2>Create Poll</h2>
+
+        <input id="pollQuestion" placeholder="Enter poll question">
+
+        <input id="opt1" placeholder="Option 1">
+        <input id="opt2" placeholder="Option 2">
+        <input id="opt3" placeholder="Option 3">
+
+        <button onclick="createPoll()">Start Poll</button>
+        <button onclick="endPoll()">End Poll</button>
+
+        <h3 id="pollStatus"></h3>
+
+        <h3>Poll Results</h3>
+        <canvas id="pollChart"></canvas>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

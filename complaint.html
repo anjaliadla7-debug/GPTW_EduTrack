@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complaints</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="sidebar">
+        <h3>Student Panel</h3>
+        <a href="student.html">Dashboard</a>
+        <a href="notice.html">Notices</a>
+        <a href="complaint.html">Complaints</a>
+        <a href="poll_student.html">Vote</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <div class="main">
+        <h2>Complaints</h2>
+
+        <!-- STUDENT VIEW -->
+        <div id="studentComplaintBox">
+            <textarea id="complaintText" placeholder="Enter your complaint"></textarea>
+            <button onclick="sendComplaint()">Send Complaint</button>
+        </div>
+
+        <!-- CR VIEW -->
+        <div id="crComplaintBox">
+            <h3>Received Complaints</h3>
+            <div id="complaintList"></div>
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+<script>
+    let user = JSON.parse(localStorage.getItem("currentUser"));
+
+    if (user && user.role === "CR") {
+        document.getElementById("studentComplaintBox").style.display = "none";
+        loadComplaints(); // CR sees complaints
+    } else {
+        document.getElementById("crComplaintBox").style.display = "none";
+    }
+</script>
+</body>
+</html>

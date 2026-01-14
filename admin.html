@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="sidebar">
+        <h3>Admin Panel</h3>
+        <a href="admin.html">Dashboard</a>
+        <a href="requests.html">Registration Requests</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="mid1.html">Mid-1 Marks</a>
+        <a href="mid2.html">Mid-2 Marks</a>
+        <a href="sem.html">Semester Marks</a>
+        <a href="poll_admin.html">Poll System</a>
+        <a href="notice.html">Notice Board</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <div class="main">
+        <h2>Approved Students</h2>
+
+        <table>
+            <tr>
+                <th>Roll</th>
+                <th>Name</th>
+                <th>Branch</th>
+                <th>Year</th>
+                <th>Role</th>
+                <th>Action</th>
+            </tr>
+            <tbody id="tableBody"></tbody>
+        </table>
+
+        <h3>Total Students: <span id="total"></span></h3>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

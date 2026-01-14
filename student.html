@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="sidebar">
+        <h3>Student Panel</h3>
+        <a href="student.html">Dashboard</a>
+        <a href="results.html">Results</a>
+        <a href="notice.html">Notices</a>
+        <a href="complaint.html">Complaints</a>
+        <a href="poll_student.html">Vote</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <div class="main">
+        <h2>Welcome Student</h2>
+
+        <div class="cards">
+            <div class="card">
+                Name<br>
+                <span id="sname"></span>
+            </div>
+            <div class="card">
+                Branch<br>
+                <span id="sbranch"></span>
+            </div>
+            <div class="card">
+                Year<br>
+                <span id="syear"></span>
+            </div>
+            <div class="card">
+                Attendance<br>
+                <span id="attendance"></span>%
+            </div>
+        </div>
+
+        <h3>Your Details</h3>
+        <table>
+            <tr>
+                <th>Roll</th>
+                <th>Name</th>
+                <th>Branch</th>
+                <th>Year</th>
+            </tr>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

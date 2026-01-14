@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-bg">
+
+<div class="overlay"></div>
+
+<div class="login-box">
+    <img src="images/logo.png" class="logo">
+    <h1>Government Polytechnic Warangal</h1>
+    <h3>Computer Science & Engineering</h3>
+
+    <select id="role">
+        <option value="">Select Role</option>
+        <option value="admin">Admin</option>
+        <option value="student">Student</option>
+    </select>
+
+    <input id="username" placeholder="Admin ID / Roll Number">
+    <input id="password" type="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+    <p id="error" class="error-msg"></p>
+
+    <p>
+        New Student?
+        <a href="signup.html" style="color:#ffd700;">Register Here</a>
+    </p>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

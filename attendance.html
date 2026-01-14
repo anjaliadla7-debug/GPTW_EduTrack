@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance (Day-wise)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="sidebar">
+        <h3>Admin Panel</h3>
+        <a href="admin.html">Dashboard</a>
+        <a href="requests.html">Registration Requests</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="mid1.html">Mid-1 Marks</a>
+        <a href="mid2.html">Mid-2 Marks</a>
+        <a href="sem.html">Semester Marks</a>
+        <a href="poll_admin.html">Poll System</a>
+        <a href="notice.html">Notice Board</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <div class="main">
+        <h2>Attendance (Day-wise)</h2>
+
+        <label><b>Select Date:</b></label>
+        <input type="date" id="attDate">
+
+        <br><br>
+
+        <table>
+            <tr>
+                <th>Roll</th>
+                <th>Name</th>
+                <th>Present</th>
+            </tr>
+            <tbody id="attBody">
+                <!-- Students will be loaded here by JS -->
+            </tbody>
+        </table>
+
+        <br>
+        <button onclick="saveAttendance()">Save Attendance</button>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
